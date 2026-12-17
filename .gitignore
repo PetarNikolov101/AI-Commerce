@@ -1,0 +1,5 @@
+backend/.env
+backend/test_request.py
+backend/test.py
+backend/app/__pycache__
+backend/app/services/__pycache__
